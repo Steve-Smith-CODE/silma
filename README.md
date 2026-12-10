@@ -1,4 +1,4 @@
-﻿# SILMA â€” Sistema Libre de Monitoreo de Lluvias de Ayacucho
+﻿# SILMA Sistema Libre de Monitoreo de Lluvias de Ayacucho
 
 Producto integrado con tres repositorios independientes, fijados mediante submÃ³dulos Git.
 
