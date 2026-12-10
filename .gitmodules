@@ -1,0 +1,9 @@
+[submodule "app"]
+	path = app
+	url = https://github.com/Steve-Smith-CODE/silma-app.git
+[submodule "api"]
+	path = api
+	url = https://github.com/Steve-Smith-CODE/silma-api.git
+[submodule "docs"]
+	path = docs
+	url = https://github.com/Steve-Smith-CODE/silma-docs.git
